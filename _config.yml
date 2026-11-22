@@ -3,7 +3,26 @@ description: "Bioh Park의 개인 실험실 · 만든 것들을 페이지 단위
 baseurl: ""
 url: "https://biohpark.github.io"
 
+lang: ko
+timezone: Asia/Seoul
+
 theme: minima   # 깔끔한 기본 테마
+
+# GitHub Pages 기본 묶음에 들어 있는 플러그인만 쓴다(Gemfile 없이 빌드)
+plugins:
+  - jekyll-feed      # /feed.xml
+  - jekyll-seo-tag   # canonical_url·description·og 태그
+
+# 글 주소: /posts/<파일 이름의 슬러그>/ (pages/·w/는 각자 주소를 그대로 쓴다)
+permalink: /posts/:title/
+
+# 글 머리 정보 기본값
+defaults:
+  - scope:
+      path: "_posts"
+      type: posts
+    values:
+      layout: post
 
 # 상단 네비게이션 (minima)
 header_pages:
